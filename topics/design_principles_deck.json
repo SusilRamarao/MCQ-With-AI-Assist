@@ -1,0 +1,275 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "Front",
+    "options": [
+      "Opposite meaning of Back",
+      "Incorrect interpretation of Back",
+      "Unrelated concept about Back",
+      "Back"
+    ],
+    "answer": 3,
+    "explanation": "Back"
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is a design pattern and why is it important in software engineering?",
+    "options": [
+      "Incorrect interpretation of A",
+      "A design pattern is a reusable solution to a common design problem that improves maintainability, reusability, and team communication",
+      "Opposite meaning of A",
+      "Unrelated concept about A"
+    ],
+    "answer": 1,
+    "explanation": "A design pattern is a reusable solution to a common design problem that improves maintainability, reusability, and team communication."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "How do you classify design patterns? Name the main categories and give examples.",
+    "options": [
+      "Unrelated concept about Patterns",
+      "Opposite meaning of Patterns",
+      "Patterns are creational, structural, and behavioral; examples include Singleton, Adapter, and Observer respectively",
+      "Incorrect interpretation of Patterns"
+    ],
+    "answer": 2,
+    "explanation": "Patterns are creational, structural, and behavioral; examples include Singleton, Adapter, and Observer respectively."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "Explain the Singleton pattern and name common pitfalls.",
+    "options": [
+      "Opposite meaning of Singleton",
+      "Unrelated concept about Singleton",
+      "Singleton ensures a single instance with global access; pitfalls include hidden dependencies, poor testability, and concurrency issues",
+      "Incorrect interpretation of Singleton"
+    ],
+    "answer": 2,
+    "explanation": "Singleton ensures a single instance with global access; pitfalls include hidden dependencies, poor testability, and concurrency issues."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is the Factory Method pattern and when would you use it?",
+    "options": [
+      "Incorrect interpretation of Factory",
+      "Unrelated concept about Factory",
+      "Factory Method defines an interface for creating objects so subclasses decide which class to instantiate, decoupling creation from use",
+      "Opposite meaning of Factory"
+    ],
+    "answer": 2,
+    "explanation": "Factory Method defines an interface for creating objects so subclasses decide which class to instantiate, decoupling creation from use."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "How is Abstract Factory different from Factory Method?",
+    "options": [
+      "Opposite meaning of Abstract",
+      "Incorrect interpretation of Abstract",
+      "Abstract Factory creates families of related objects without specifying concrete classes, while Factory Method creates one product via subclass override",
+      "Unrelated concept about Abstract"
+    ],
+    "answer": 2,
+    "explanation": "Abstract Factory creates families of related objects without specifying concrete classes, while Factory Method creates one product via subclass override."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What problem does the Builder pattern solve and give a use case?",
+    "options": [
+      "Incorrect interpretation of Builder",
+      "Builder separates construction from representation to build complex objects step by step, e",
+      "Unrelated concept about Builder",
+      "Opposite meaning of Builder"
+    ],
+    "answer": 1,
+    "explanation": "Builder separates construction from representation to build complex objects step by step, e.g., assembling immutable objects with many optional fields."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is the Prototype pattern and where would you apply it?",
+    "options": [
+      "Prototype creates new objects by cloning existing instances, useful when creation is expensive or complex",
+      "Opposite meaning of Prototype",
+      "Unrelated concept about Prototype",
+      "Incorrect interpretation of Prototype"
+    ],
+    "answer": 0,
+    "explanation": "Prototype creates new objects by cloning existing instances, useful when creation is expensive or complex."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "Describe the Adapter pattern and a scenario where it is useful.",
+    "options": [
+      "Incorrect interpretation of Adapter",
+      "Opposite meaning of Adapter",
+      "Unrelated concept about Adapter",
+      "Adapter converts one interface to another that clients expect, enabling use of incompatible APIs like wrapping a legacy service"
+    ],
+    "answer": 3,
+    "explanation": "Adapter converts one interface to another that clients expect, enabling use of incompatible APIs like wrapping a legacy service."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "How does the Decorator pattern help in adding functionality to objects?",
+    "options": [
+      "Incorrect interpretation of Decorator",
+      "Decorator attaches responsibilities to objects dynamically via wrapping, enabling feature composition without subclassing",
+      "Opposite meaning of Decorator",
+      "Unrelated concept about Decorator"
+    ],
+    "answer": 1,
+    "explanation": "Decorator attaches responsibilities to objects dynamically via wrapping, enabling feature composition without subclassing."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Compare Proxy and Decorator patterns.",
+    "options": [
+      "Proxy controls access or adds indirection to a real subject, while Decorator transparently adds behavior by wrapping the subject",
+      "Opposite meaning of Proxy",
+      "Unrelated concept about Proxy",
+      "Incorrect interpretation of Proxy"
+    ],
+    "answer": 0,
+    "explanation": "Proxy controls access or adds indirection to a real subject, while Decorator transparently adds behavior by wrapping the subject."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "What is the Facade pattern and how does it simplify complex subsystems?",
+    "options": [
+      "Opposite meaning of Facade",
+      "Unrelated concept about Facade",
+      "Facade provides a unified interface to a complex subsystem, reducing coupling and offering a simple entry point",
+      "Incorrect interpretation of Facade"
+    ],
+    "answer": 2,
+    "explanation": "Facade provides a unified interface to a complex subsystem, reducing coupling and offering a simple entry point."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Differentiate Bridge and Adapter with examples.",
+    "options": [
+      "Unrelated concept about Bridge",
+      "Incorrect interpretation of Bridge",
+      "Bridge decouples abstraction from implementation to vary both independently, while Adapter retrofits compatibility between existing interfaces",
+      "Opposite meaning of Bridge"
+    ],
+    "answer": 2,
+    "explanation": "Bridge decouples abstraction from implementation to vary both independently, while Adapter retrofits compatibility between existing interfaces."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is the Composite pattern and how does it help in tree-like structures?",
+    "options": [
+      "Composite composes objects into tree structures so clients treat individuals and compositions uniformly",
+      "Unrelated concept about Composite",
+      "Incorrect interpretation of Composite",
+      "Opposite meaning of Composite"
+    ],
+    "answer": 0,
+    "explanation": "Composite composes objects into tree structures so clients treat individuals and compositions uniformly."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Explain the Observer pattern and give a real-world application.",
+    "options": [
+      "Opposite meaning of Observer",
+      "Observer defines a one-to-many dependency so observers update automatically when the subject changes, e",
+      "Unrelated concept about Observer",
+      "Incorrect interpretation of Observer"
+    ],
+    "answer": 1,
+    "explanation": "Observer defines a one-to-many dependency so observers update automatically when the subject changes, e.g., GUI listeners or pub-sub."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "How does the Strategy pattern allow for flexible algorithms?",
+    "options": [
+      "Strategy defines a family of algorithms, encapsulates them, and lets clients switch behavior at runtime via composition",
+      "Opposite meaning of Strategy",
+      "Incorrect interpretation of Strategy",
+      "Unrelated concept about Strategy"
+    ],
+    "answer": 0,
+    "explanation": "Strategy defines a family of algorithms, encapsulates them, and lets clients switch behavior at runtime via composition."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "What is the Command pattern and why is it useful in GUI applications?",
+    "options": [
+      "Unrelated concept about Command",
+      "Command encapsulates a request as an object to support undo/redo, queuing, and macros, common in GUI menu actions",
+      "Incorrect interpretation of Command",
+      "Opposite meaning of Command"
+    ],
+    "answer": 1,
+    "explanation": "Command encapsulates a request as an object to support undo/redo, queuing, and macros, common in GUI menu actions."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "Explain the Chain of Responsibility pattern with a practical example.",
+    "options": [
+      "Unrelated concept about Chain",
+      "Incorrect interpretation of Chain",
+      "Opposite meaning of Chain",
+      "Chain of Responsibility passes requests along a chain until handled, fitting pipelines like middleware or logging filters"
+    ],
+    "answer": 3,
+    "explanation": "Chain of Responsibility passes requests along a chain until handled, fitting pipelines like middleware or logging filters."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "How does the State pattern help in object behavior management?",
+    "options": [
+      "Unrelated concept about State",
+      "State lets an object alter behavior when internal state changes by delegating to state objects",
+      "Opposite meaning of State",
+      "Incorrect interpretation of State"
+    ],
+    "answer": 1,
+    "explanation": "State lets an object alter behavior when internal state changes by delegating to state objects."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "When would you use the Template Method pattern?",
+    "options": [
+      "Incorrect interpretation of Template",
+      "Template Method defines the algorithm skeleton in a base class while allowing subclasses to override specific steps",
+      "Opposite meaning of Template",
+      "Unrelated concept about Template"
+    ],
+    "answer": 1,
+    "explanation": "Template Method defines the algorithm skeleton in a base class while allowing subclasses to override specific steps."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question": "What is the difference between Dependency Injection and Service Locator?",
+    "options": [
+      "Unrelated concept about Dependency",
+      "Opposite meaning of Dependency",
+      "Incorrect interpretation of Dependency",
+      "Dependency Injection supplies dependencies from the outside for explicit wiring and testability, while Service Locator hides lookups behind a registry"
+    ],
+    "answer": 3,
+    "explanation": "Dependency Injection supplies dependencies from the outside for explicit wiring and testability, while Service Locator hides lookups behind a registry."
+  }
+]

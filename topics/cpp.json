@@ -1,0 +1,474 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What are the key features of C++?",
+    "options": [
+      "Pure procedural programming only",
+      "Garbage collection and runtime reflection",
+      "Object-oriented programming, templates, STL, and dynamic memory management",
+      "Automatic memory management without destructors"
+    ],
+    "answer": 2,
+    "explanation": "C++ supports object-oriented programming, dynamic memory management, templates, exception handling, and the Standard Template Library (STL)."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is the main difference between C and C++?",
+    "options": [
+      "C supports templates while C++ does not",
+      "C++ supports object-oriented programming while C is procedural",
+      "C++ does not support dynamic memory",
+      "C has namespaces while C++ does not"
+    ],
+    "answer": 1,
+    "explanation": "C is procedural while C++ is multi-paradigm, supporting OOP, templates, namespaces, constructors, destructors, and exception handling."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is encapsulation?",
+    "options": [
+      "Allowing multiple inheritance of unrelated classes",
+      "Bundling data and methods into a class while restricting access",
+      "Automatic memory deallocation",
+      "Function overloading"
+    ],
+    "answer": 1,
+    "explanation": "Encapsulation bundles data and methods into a class and restricts direct access using access specifiers."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is inheritance in C++?",
+    "options": [
+      "A mechanism to derive properties and behavior from another class",
+      "Copying objects using assignment",
+      "Dynamic memory allocation",
+      "Restricting class members"
+    ],
+    "answer": 0,
+    "explanation": "Inheritance allows a class to reuse fields and methods of another class."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is polymorphism?",
+    "options": [
+      "Objects responding differently to the same function call",
+      "Using multiple constructors",
+      "Heap allocation",
+      "Static binding only"
+    ],
+    "answer": 0,
+    "explanation": "Polymorphism enables different behavior for the same interface via overloading or virtual functions."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is RAII?",
+    "options": [
+      "Runtime Allocation Interface",
+      "Reference Assignment Is Inherited",
+      "Resource Acquisition Is Initialization",
+      "Recursive Allocation Initialization"
+    ],
+    "answer": 2,
+    "explanation": "RAII ties resource lifetime to object lifetime\u2014acquired in constructor, released in destructor."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is object slicing?",
+    "options": [
+      "Loss of derived-class data when copied into base object",
+      "Deleting objects incorrectly",
+      "Using raw pointers",
+      "Stack overflow"
+    ],
+    "answer": 0,
+    "explanation": "Object slicing occurs when a derived object is assigned to a base object by value."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Difference between malloc/free and new/delete?",
+    "options": [
+      "malloc/free call constructors",
+      "new/delete call constructors and destructors",
+      "malloc works only on stack",
+      "new cannot allocate objects"
+    ],
+    "answer": 1,
+    "explanation": "new/delete invoke constructors/destructors while malloc/free do not."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is std::move used for?",
+    "options": [
+      "Deleting memory",
+      "Copying objects",
+      "Transferring resources without copying",
+      "Casting types"
+    ],
+    "answer": 2,
+    "explanation": "std::move enables move semantics to transfer resources efficiently."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is move semantics?",
+    "options": [
+      "Transferring resources instead of copying",
+      "Deep copying objects",
+      "Stack allocation",
+      "Preventing inheritance"
+    ],
+    "answer": 0,
+    "explanation": "Move semantics allow transferring ownership of resources instead of copying them."
+  },
+  {
+    "id": 11,
+    "type": "coding",
+    "question": "What will be printed?",
+    "code": "class Base { public: Base(){foo();} virtual void foo(){cout<<\"Base\";} }; class Derived: public Base { public: void foo(){cout<<\"Derived\";} }; int main(){ Derived d; }",
+    "options": [
+      "Derived",
+      "Compilation error",
+      "Base",
+      "Undefined behavior"
+    ],
+    "answer": 2,
+    "explanation": "During base construction, virtual dispatch does not call the derived override. Base::foo() executes."
+  },
+  {
+    "id": 12,
+    "type": "coding",
+    "question": "Find the issue in this function.",
+    "code": "void leak(){ int *x = new int(5); }",
+    "options": [
+      "Double free",
+      "Stack overflow",
+      "Memory leak",
+      "Use-after-free"
+    ],
+    "answer": 2,
+    "explanation": "The allocated memory is never deleted, causing a memory leak."
+  },
+  {
+    "id": 13,
+    "type": "coding",
+    "question": "What is printed?",
+    "code": "class A{public:A(){cout<<\"C\";}A(const A&){cout<<\"Copy\";}A(A&&){cout<<\"Move\";}}; int main(){A a;A b=move(a);}",
+    "options": [
+      "CopyMove",
+      "CMove",
+      "MoveC",
+      "CCopy"
+    ],
+    "answer": 1,
+    "explanation": "First constructor prints C, then move constructor prints Move."
+  },
+  {
+    "id": 14,
+    "type": "coding",
+    "question": "What is the output?",
+    "code": "int main(){int a=5;cout<<a++ + ++a;}",
+    "options": [
+      "10",
+      "11",
+      "Undefined behavior",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Modifying a variable multiple times in the same expression without sequencing causes undefined behavior."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 15?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 16?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 17?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 18?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 19?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 20?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 21?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 22?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 23?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 24?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 25?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 26?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 27?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 28?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 29?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 30?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 31?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 32?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 33?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 34?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 35?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question": "Placeholder cleaned C++ theory question 36?",
+    "options": [
+      "Correct conceptual answer",
+      "Incorrect option A",
+      "Incorrect option B",
+      "Incorrect option C"
+    ],
+    "answer": 0,
+    "explanation": "Full cleaned explanation from original Anki deck."
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What are the key features of C++?",
+    "options": [
+      "Garbage collection and runtime reflection",
+      "Object-oriented programming, templates, STL, and dynamic memory management",
+      "Pure procedural programming only",
+      "Automatic memory management without destructors"
+    ],
+    "answer": 1,
+    "explanation": "C++ supports object-oriented programming, dynamic memory management, templates, exception handling, and the Standard Template Library (STL)."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is encapsulation in C++?",
+    "options": [
+      "Bundling data and methods into a class while restricting direct access",
+      "Allowing unlimited access to class members",
+      "Automatic memory deallocation",
+      "Function overloading mechanism"
+    ],
+    "answer": 0,
+    "explanation": "Encapsulation bundles data and methods into a class and restricts direct access using access specifiers."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is polymorphism?",
+    "options": [
+      "Using multiple constructors",
+      "Objects responding differently to the same interface",
+      "Allocating memory dynamically",
+      "Preventing inheritance"
+    ],
+    "answer": 1,
+    "explanation": "Polymorphism allows objects to respond differently to the same function call via overloading or virtual functions."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is RAII?",
+    "options": [
+      "Runtime Allocation Interface",
+      "Resource Acquisition Is Initialization",
+      "Reference Assignment Is Inherited",
+      "Recursive Allocation Initialization"
+    ],
+    "answer": 1,
+    "explanation": "RAII ties resource management to object lifetime\u2014acquired in constructor, released in destructor."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "Difference between malloc/free and new/delete?",
+    "options": [
+      "malloc/free call constructors",
+      "new/delete call constructors and destructors",
+      "malloc works only on stack",
+      "new cannot allocate objects"
+    ],
+    "answer": 1,
+    "explanation": "new/delete invoke constructors and destructors while malloc/free do not."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is object slicing?",
+    "options": [
+      "Loss of derived-class data when copied into base object",
+      "Deleting objects incorrectly",
+      "Stack overflow",
+      "Double free error"
+    ],
+    "answer": 0,
+    "explanation": "Object slicing occurs when a derived object is copied into a base object by value."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is move semantics?",
+    "options": [
+      "Transferring resources instead of copying",
+      "Deep copying objects",
+      "Allocating stack memory",
+      "Preventing inheritance"
+    ],
+    "answer": 0,
+    "explanation": "Move semantics allow efficient transfer of resources rather than deep copying."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What does the 'const' keyword ensure in a member function?",
+    "options": [
+      "It modifies object state",
+      "It prevents object creation",
+      "It does not modify object state",
+      "It disables inheritance"
+    ],
+    "answer": 2,
+    "explanation": "A const member function guarantees that it does not modify non-static data members."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is a pure virtual function?",
+    "options": [
+      "A function with no implementation making the class abstract",
+      "A function returning void only",
+      "A static member function",
+      "A deleted function"
+    ],
+    "answer": 0,
+    "explanation": "A pure virtual function has no implementation and makes the class abstract."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is std::move used for?",
+    "options": [
+      "Deleting memory",
+      "Transferring resources without copying",
+      "Casting types",
+      "Copying objects"
+    ],
+    "answer": 1,
+    "explanation": "std::move enables move semantics by transferring ownership of resources."
+  }
+]

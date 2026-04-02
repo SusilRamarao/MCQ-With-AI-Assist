@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "Why should a base class destructor be virtual?",
+    "options": [
+      "To improve performance",
+      "To allow polymorphic deletion",
+      "To avoid memory allocation",
+      "To enable multiple inheritance"
+    ],
+    "answer": 1,
+    "explanation": "A virtual destructor ensures that when a derived object is deleted through a base class pointer, the derived class destructor is also invoked. Without it, only the base destructor runs, leading to resource leaks or undefined behavior."
+  },
+  {
+    "id": 2,
+    "type": "coding",
+    "question": "What happens when deleting a derived object through a base pointer if the base destructor is not virtual?",
+    "code": "struct Base { ~Base() {} };\nstruct Derived : Base { ~Derived() {} };\nBase* b = new Derived();\ndelete b;",
+    "options": [
+      "Both destructors are called",
+      "Only Derived destructor is called",
+      "Only Base destructor is called",
+      "Undefined behavior"
+    ],
+    "answer": 3,
+    "explanation": "Deleting a derived object through a base pointer without a virtual destructor results in undefined behavior according to the C++ standard. Typically only the base destructor is called, but the behavior is not guaranteed."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "Which principle of OOP is achieved using virtual functions?",
+    "options": [
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism",
+      "Abstraction"
+    ],
+    "answer": 2,
+    "explanation": "Virtual functions enable runtime polymorphism, allowing the correct function implementation to be called based on the actual object type rather than the pointer type."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "Which keyword prevents a class from being inherited?",
+    "options": [
+      "static",
+      "private",
+      "sealed",
+      "final"
+    ],
+    "answer": 3,
+    "explanation": "The 'final' keyword prevents a class from being inherited or a virtual function from being overridden, enforcing design constraints."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "Which smart pointer enforces sole ownership?",
+    "options": [
+      "shared_ptr",
+      "weak_ptr",
+      "unique_ptr",
+      "auto_ptr"
+    ],
+    "answer": 2,
+    "explanation": "std::unique_ptr enforces exclusive ownership of a resource and cannot be copied, only moved. This makes ownership semantics explicit and safe."
+  },
+  {
+    "id": 6,
+    "type": "coding",
+    "question": "What is the output of the following code?",
+    "code": "struct A {\n  virtual void f() { std::cout << \"A\"; }\n};\nstruct B : A {\n  void f() override { std::cout << \"B\"; }\n};\nA* a = new B();\na->f();",
+    "options": [
+      "A",
+      "B",
+      "Compilation error",
+      "Undefined behavior"
+    ],
+    "answer": 1,
+    "explanation": "Because f() is virtual and the object is of type B, dynamic dispatch calls B::f(), printing 'B'."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What problem does a virtual destructor solve?",
+    "options": [
+      "Object slicing",
+      "Memory leaks during polymorphic deletion",
+      "Multiple inheritance ambiguity",
+      "Diamond problem"
+    ],
+    "answer": 1,
+    "explanation": "A virtual destructor ensures that all destructors in the inheritance chain are called, preventing memory leaks when deleting derived objects via base pointers."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Which of the following is NOT a benefit of encapsulation?",
+    "options": [
+      "Improved maintainability",
+      "Better abstraction",
+      "Direct access to internal data",
+      "Reduced coupling"
+    ],
+    "answer": 2,
+    "explanation": "Encapsulation hides internal data and exposes controlled interfaces. Direct access to internal data breaks encapsulation."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What happens when an object is sliced?",
+    "options": [
+      "Derived part is lost when copied as base",
+      "Only virtual functions are removed",
+      "Object becomes abstract",
+      "Compilation error occurs"
+    ],
+    "answer": 0,
+    "explanation": "Object slicing occurs when a derived object is copied into a base object by value, causing the derived-specific data and behavior to be lost."
+  },
+  {
+    "id": 10,
+    "type": "coding",
+    "question": "Which constructor is called first?",
+    "code": "struct Base { Base() { std::cout << \"Base\"; } };\nstruct Derived : Base { Derived() { std::cout << \"Derived\"; } };\nDerived d;",
+    "options": [
+      "Derived only",
+      "Base only",
+      "Derived then Base",
+      "Base then Derived"
+    ],
+    "answer": 3,
+    "explanation": "Base class constructors are always called before derived class constructors to ensure proper initialization."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Which OOP concept allows different implementations of the same interface?",
+    "options": [
+      "Inheritance",
+      "Polymorphism",
+      "Encapsulation",
+      "Composition"
+    ],
+    "answer": 1,
+    "explanation": "Polymorphism allows multiple derived classes to provide different implementations of the same virtual function."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "When should you prefer composition over inheritance?",
+    "options": [
+      "When IS-A relationship exists",
+      "When code reuse is needed without tight coupling",
+      "When polymorphism is required",
+      "When performance is critical"
+    ],
+    "answer": 1,
+    "explanation": "Composition promotes loose coupling and flexibility, avoiding the rigid hierarchy and tight coupling introduced by inheritance."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Which access specifier allows access only within the same class?",
+    "options": [
+      "public",
+      "protected",
+      "private",
+      "friend"
+    ],
+    "answer": 2,
+    "explanation": "Private members are accessible only within the class itself, enforcing strong encapsulation."
+  },
+  {
+    "id": 14,
+    "type": "coding",
+    "question": "What is the output?",
+    "code": "struct A { virtual void f() { std::cout << \"A\"; } };\nstruct B : A { void f() { std::cout << \"B\"; } };\nA* p = new B();\np->f();",
+    "options": [
+      "A",
+      "B",
+      "Compilation error",
+      "Undefined behavior"
+    ],
+    "answer": 1,
+    "explanation": "The function f() is virtual, so the call is resolved at runtime based on the actual object type B."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What is the main role of an abstract class?",
+    "options": [
+      "To improve performance",
+      "To provide base implementation only",
+      "To define interfaces and shared behavior",
+      "To prevent object creation"
+    ],
+    "answer": 2,
+    "explanation": "Abstract classes define common interfaces and shared behavior while allowing derived classes to provide specific implementations."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "Which function cannot be virtual?",
+    "options": [
+      "Destructor",
+      "Constructor",
+      "Copy assignment operator",
+      "Member function"
+    ],
+    "answer": 1,
+    "explanation": "Constructors cannot be virtual because virtual dispatch requires an already constructed object."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "Why is object slicing dangerous?",
+    "options": [
+      "It causes memory leaks",
+      "It removes derived-specific behavior",
+      "It breaks compilation",
+      "It causes race conditions"
+    ],
+    "answer": 1,
+    "explanation": "Object slicing removes the derived part of an object, leading to loss of behavior and incorrect program logic."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "Which keyword enforces that a virtual function must be overridden?",
+    "options": [
+      "virtual",
+      "override",
+      "final",
+      "explicit"
+    ],
+    "answer": 1,
+    "explanation": "The 'override' keyword ensures at compile time that a virtual function is actually overriding a base class function."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "Which design principle favors 'has-a' instead of 'is-a'?",
+    "options": [
+      "Inheritance",
+      "Encapsulation",
+      "Composition",
+      "Polymorphism"
+    ],
+    "answer": 2,
+    "explanation": "Composition models 'has-a' relationships and is generally preferred over inheritance for flexibility and maintainability."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "Which C++ feature enables runtime polymorphism?",
+    "options": [
+      "Templates",
+      "Function overloading",
+      "Virtual functions",
+      "Inlining"
+    ],
+    "answer": 2,
+    "explanation": "Runtime polymorphism in C++ is achieved through virtual functions and dynamic dispatch via base class pointers or references."
+  }
+]

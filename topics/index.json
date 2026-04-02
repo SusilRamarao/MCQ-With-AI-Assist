@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cpp_oop",
+    "title": "C++ OOP",
+    "file": "cpp.json"
+  },
+  {
+    "id": "cpp_coding",
+    "title": "C++ Coding Questions",
+    "file": "cpp_coding_questions.json"
+  },
+  {
+    "id": "cpp_core_theory",
+    "title": "C++ Core Theory",
+    "file": "cpp_core_theory.json"
+  },
+  {
+    "id": "design_principles",
+    "title": "Design Principles",
+    "file": "design_principles_deck.json"
+  },
+  {
+    "id": "memory_dump",
+    "title": "Memory Dump",
+    "file": "memory_dump_deck.json"
+  }
+]

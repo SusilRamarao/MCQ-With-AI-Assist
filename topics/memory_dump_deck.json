@@ -1,0 +1,340 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is a memory dump in C++",
+    "options": [
+      "Opposite meaning of A",
+      "Incorrect interpretation of A",
+      "Unrelated concept about A",
+      "A memory dump is a snapshot of a programs memory state captured at the time of a crash or abnormal termination"
+    ],
+    "answer": 3,
+    "explanation": "A memory dump is a snapshot of a programs memory state captured at the time of a crash or abnormal termination"
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "Why are memory dumps useful in C++",
+    "options": [
+      "Unrelated concept about They",
+      "Incorrect interpretation of They",
+      "They allow post mortem debugging when the program cannot be debugged live",
+      "Opposite meaning of They"
+    ],
+    "answer": 2,
+    "explanation": "They allow post mortem debugging when the program cannot be debugged live"
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is post mortem debugging",
+    "options": [
+      "Post mortem debugging is analyzing a program after it has crashed using a memory dump",
+      "Unrelated concept about Post",
+      "Incorrect interpretation of Post",
+      "Opposite meaning of Post"
+    ],
+    "answer": 0,
+    "explanation": "Post mortem debugging is analyzing a program after it has crashed using a memory dump"
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What information does a memory dump contain",
+    "options": [
+      "Unrelated concept about It",
+      "It contains memory contents register values stack trace and execution context",
+      "Opposite meaning of It",
+      "Incorrect interpretation of It"
+    ],
+    "answer": 1,
+    "explanation": "It contains memory contents register values stack trace and execution context"
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "How is a memory dump different from a debugger",
+    "options": [
+      "Opposite meaning of A",
+      "A debugger works on a running program while a memory dump is analyzed after the program has crashed",
+      "Incorrect interpretation of A",
+      "Unrelated concept about A"
+    ],
+    "answer": 1,
+    "explanation": "A debugger works on a running program while a memory dump is analyzed after the program has crashed"
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is a core dump in C++",
+    "options": [
+      "A core dump is a file that stores the memory image of a crashed program",
+      "Unrelated concept about A",
+      "Incorrect interpretation of A",
+      "Opposite meaning of A"
+    ],
+    "answer": 0,
+    "explanation": "A core dump is a file that stores the memory image of a crashed program"
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What causes a memory dump in C++",
+    "options": [
+      "Incorrect interpretation of Invalid",
+      "Opposite meaning of Invalid",
+      "Invalid memory access segmentation fault stack corruption or unhandled exceptions",
+      "Unrelated concept about Invalid"
+    ],
+    "answer": 2,
+    "explanation": "Invalid memory access segmentation fault stack corruption or unhandled exceptions"
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is a segmentation fault",
+    "options": [
+      "Opposite meaning of It",
+      "It is an error caused by accessing memory that the program does not own",
+      "Incorrect interpretation of It",
+      "Unrelated concept about It"
+    ],
+    "answer": 1,
+    "explanation": "It is an error caused by accessing memory that the program does not own"
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "How does a null pointer cause a crash",
+    "options": [
+      "Unrelated concept about Dereferencing",
+      "Opposite meaning of Dereferencing",
+      "Incorrect interpretation of Dereferencing",
+      "Dereferencing a null pointer accesses invalid memory leading to a crash"
+    ],
+    "answer": 3,
+    "explanation": "Dereferencing a null pointer accesses invalid memory leading to a crash"
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "How does buffer overflow lead to memory dump",
+    "options": [
+      "Opposite meaning of It",
+      "Incorrect interpretation of It",
+      "It corrupts adjacent memory which can crash the program",
+      "Unrelated concept about It"
+    ],
+    "answer": 2,
+    "explanation": "It corrupts adjacent memory which can crash the program"
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is stack corruption",
+    "options": [
+      "Stack corruption occurs when stack memory is overwritten unexpectedly",
+      "Unrelated concept about Stack",
+      "Incorrect interpretation of Stack",
+      "Opposite meaning of Stack"
+    ],
+    "answer": 0,
+    "explanation": "Stack corruption occurs when stack memory is overwritten unexpectedly"
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "What is heap corruption",
+    "options": [
+      "Unrelated concept about Heap",
+      "Heap corruption occurs due to invalid allocation deallocation or overwrite of heap memory",
+      "Incorrect interpretation of Heap",
+      "Opposite meaning of Heap"
+    ],
+    "answer": 1,
+    "explanation": "Heap corruption occurs due to invalid allocation deallocation or overwrite of heap memory"
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "How does double free cause a crash",
+    "options": [
+      "Unrelated concept about Freeing",
+      "Opposite meaning of Freeing",
+      "Incorrect interpretation of Freeing",
+      "Freeing the same memory twice corrupts heap metadata"
+    ],
+    "answer": 3,
+    "explanation": "Freeing the same memory twice corrupts heap metadata"
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is use after free",
+    "options": [
+      "It occurs when memory is accessed after it has been freed",
+      "Opposite meaning of It",
+      "Incorrect interpretation of It",
+      "Unrelated concept about It"
+    ],
+    "answer": 0,
+    "explanation": "It occurs when memory is accessed after it has been freed"
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What is the role of stack trace in a dump",
+    "options": [
+      "Stack trace shows the function call sequence at the time of crash",
+      "Opposite meaning of Stack",
+      "Incorrect interpretation of Stack",
+      "Unrelated concept about Stack"
+    ],
+    "answer": 0,
+    "explanation": "Stack trace shows the function call sequence at the time of crash"
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "Why are registers important in a dump",
+    "options": [
+      "Unrelated concept about Registers",
+      "Incorrect interpretation of Registers",
+      "Registers show the CPU state and instruction being executed",
+      "Opposite meaning of Registers"
+    ],
+    "answer": 2,
+    "explanation": "Registers show the CPU state and instruction being executed"
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "What is the program counter",
+    "options": [
+      "Incorrect interpretation of It",
+      "Opposite meaning of It",
+      "Unrelated concept about It",
+      "It points to the instruction that caused the crash"
+    ],
+    "answer": 3,
+    "explanation": "It points to the instruction that caused the crash"
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "How do debuggers analyze dumps",
+    "options": [
+      "Incorrect interpretation of They",
+      "They load the dump and map memory to source code symbols",
+      "Opposite meaning of They",
+      "Unrelated concept about They"
+    ],
+    "answer": 1,
+    "explanation": "They load the dump and map memory to source code symbols"
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "What are symbols in dump analysis",
+    "options": [
+      "Symbols map memory addresses to function names and source lines",
+      "Opposite meaning of Symbols",
+      "Incorrect interpretation of Symbols",
+      "Unrelated concept about Symbols"
+    ],
+    "answer": 0,
+    "explanation": "Symbols map memory addresses to function names and source lines"
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "Why are symbols required",
+    "options": [
+      "Without symbols it is hard to understand stack traces",
+      "Incorrect interpretation of Without",
+      "Opposite meaning of Without",
+      "Unrelated concept about Without"
+    ],
+    "answer": 0,
+    "explanation": "Without symbols it is hard to understand stack traces"
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question": "Can memory leaks cause a dump",
+    "options": [
+      "Memory leaks usually do not crash immediately but can lead to failure over time",
+      "Incorrect interpretation of Memory",
+      "Opposite meaning of Memory",
+      "Unrelated concept about Memory"
+    ],
+    "answer": 0,
+    "explanation": "Memory leaks usually do not crash immediately but can lead to failure over time"
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question": "Difference between memory leak and corruption",
+    "options": [
+      "Leak loses memory while corruption overwrites valid memory",
+      "Unrelated concept about Leak",
+      "Opposite meaning of Leak",
+      "Incorrect interpretation of Leak"
+    ],
+    "answer": 0,
+    "explanation": "Leak loses memory while corruption overwrites valid memory"
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question": "Why dumps are critical in production",
+    "options": [
+      "Opposite meaning of Debuggers",
+      "Incorrect interpretation of Debuggers",
+      "Unrelated concept about Debuggers",
+      "Debuggers cannot be attached in production so dumps are used"
+    ],
+    "answer": 3,
+    "explanation": "Debuggers cannot be attached in production so dumps are used"
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question": "How are dumps triggered automatically",
+    "options": [
+      "Opposite meaning of The",
+      "Incorrect interpretation of The",
+      "The operating system triggers dumps on fatal exceptions",
+      "Unrelated concept about The"
+    ],
+    "answer": 2,
+    "explanation": "The operating system triggers dumps on fatal exceptions"
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question": "What tools analyze memory dumps",
+    "options": [
+      "Unrelated concept about Debuggers",
+      "Incorrect interpretation of Debuggers",
+      "Debuggers and dump analysis tools are used",
+      "Opposite meaning of Debuggers"
+    ],
+    "answer": 2,
+    "explanation": "Debuggers and dump analysis tools are used"
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question": "What is the biggest advantage of memory dumps",
+    "options": [
+      "Unrelated concept about They",
+      "Opposite meaning of They",
+      "Incorrect interpretation of They",
+      "They capture the exact failure state for accurate debugging"
+    ],
+    "answer": 3,
+    "explanation": "They capture the exact failure state for accurate debugging"
+  }
+]

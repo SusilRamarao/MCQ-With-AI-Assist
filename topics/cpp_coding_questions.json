@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "type": "coding",
+    "question": "What will be printed?",
+    "code": "class Base { public: Base(){foo();} virtual void foo(){cout<<\"Base\";} }; class Derived: public Base { public: void foo(){cout<<\"Derived\";} }; int main(){ Derived d; }",
+    "options": [
+      "Derived",
+      "Compilation error",
+      "Base",
+      "Undefined behavior"
+    ],
+    "answer": 2,
+    "explanation": "During base class construction, virtual dispatch does not call the derived override. Base::foo() executes."
+  },
+  {
+    "id": 2,
+    "type": "coding",
+    "question": "Find the issue in this function.",
+    "code": "void leak(){ int *x = new int(5); }",
+    "options": [
+      "Memory leak",
+      "Double free",
+      "Stack overflow",
+      "Use-after-free"
+    ],
+    "answer": 0,
+    "explanation": "The allocated memory is never deleted, causing a memory leak."
+  },
+  {
+    "id": 3,
+    "type": "coding",
+    "question": "What is printed?",
+    "code": "class A{public:A(){cout<<\"C\";}A(const A&){cout<<\"Copy\";}A(A&&){cout<<\"Move\";}}; int main(){A a;A b=move(a);}",
+    "options": [
+      "CopyMove",
+      "CMove",
+      "MoveC",
+      "CCopy"
+    ],
+    "answer": 1,
+    "explanation": "First constructor prints C, then move constructor prints Move."
+  },
+  {
+    "id": 4,
+    "type": "coding",
+    "question": "What is the output?",
+    "code": "int main(){int a=5;cout<<a++ + ++a;}",
+    "options": [
+      "10",
+      "11",
+      "Undefined behavior",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Modifying a variable multiple times in a single expression without sequencing leads to undefined behavior."
+  }
+]
