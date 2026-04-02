@@ -1,8 +1,22 @@
-A simple MCQ quiz app with AI helper assistant.
+# MCQ-With-AI-Assist
 
-#1. Adding new deck of questions in the app.
-To add more topics question you can add in a specific json format
-For Example test.json
+A simple MCQ quiz app with an AI-powered helper assistant.
+
+---
+
+## Features
+
+- Multiple-choice quizzes on various topics
+- Easily add new question decks
+- AI assistant powered by Google Gemini for explanations and help
+
+---
+
+## 1. Adding a New Deck of Questions
+
+To add more topics/questions, create a JSON file in the following format (e.g., `test.json`):
+
+```json
 [
   {
     "id": 1,
@@ -29,17 +43,57 @@ For Example test.json
     ],
     "answer": 0,
     "explanation": "Encapsulation bundles data and methods into a class and restricts direct access using access specifiers."
-  },
+  }
 ]
+```
 
-Then add the json in topics/index.json, with a proper title.
+1. Add your JSON file to the `topics/` directory.
+2. Update `topics/index.json` to include your new deck with a proper title.
 
-Now you added your deck of questions to the app.
+---
 
-#2. Now to make the AI assistant work, first generate api key from google gemini and add it in the quiz_ai_backend/.env file.
-At present I have made it work for google gemini assistant only.
+## 2. Setting Up the AI Assistant
 
-#3 RUN APP
-run requirements.txt inside quiz_ai_backend then inside the folder run `uvicorn main:app --reload`
-Then move to the previous folder and run `python -m http.server 5500`
+1. Generate an API key from [Google Gemini](https://ai.google.com/gemini).
+2. Add your API key to the `quiz_ai_backend/.env` file as follows:
 
+   ```
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+*Currently, the app supports Google Gemini as the AI assistant.*
+
+---
+
+## 3. Running the App
+
+1. **Backend Setup:**
+   - Navigate to `quiz_ai_backend/`.
+   - Install dependencies:
+     ```
+     pip install -r requirements.txt
+     ```
+   - Start the backend server:
+     ```
+     uvicorn main:app --reload
+     ```
+
+2. **Frontend Setup:**
+   - Move to the project root directory.
+   - Start a simple HTTP server:
+     ```
+     python -m http.server 5500
+     ```
+   - Open your browser and go to [http://localhost:5500](http://localhost:5500).
+
+---
+
+## Contributing
+
+Feel free to submit issues or pull requests to improve the app!
+
+---
+
+## License
+
+MIT License
