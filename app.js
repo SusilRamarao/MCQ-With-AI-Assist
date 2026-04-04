@@ -134,7 +134,23 @@ async function askAI(i, presetQuery = null) {
     });
 
     const data = await res.json();
-    responseBox.innerHTML = data.answer;
+    // Format the AI response: split by double newlines or single newlines, wrap in <p> tags
+    let formatted = data.answer
+      ? data.answer
+          .split(/\n{2,}/) // split by double newlines (paragraphs)
+          .map(paragraph => paragraph.trim())
+          .filter(Boolean)
+          .map(paragraph =>
+            paragraph
+              .split(/\n/) // split by single newlines (line breaks)
+              .map(line => line.trim())
+              .filter(Boolean)
+              .map(line => `<p>${line}</p>`)
+              .join("")
+          )
+          .join("")
+      : "";
+    responseBox.innerHTML = formatted || "No response.";
 
   } catch (err) {
     responseBox.innerHTML = "Error connecting to AI.";
@@ -165,11 +181,11 @@ function evaluate() {
     if (userAnswer === q.answer) {
       score++;
       resultDiv.className = "alert alert-success mt-3";
-      resultDiv.innerHTML = "✔ Correct";
+      resultDiv.innerHTML = "Correct";
     } else {
       resultDiv.className = "alert alert-danger mt-3";
       resultDiv.innerHTML = `
-        ❌ Wrong<br>
+         Wrong<br>
         <b>Your answer:</b> ${
           userAnswer !== null ? q.options[userAnswer] : "Not answered"
         }<br>
